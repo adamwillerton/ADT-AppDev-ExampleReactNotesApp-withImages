@@ -2,7 +2,7 @@
 graph TD
    UI[Frontend UI] --> API[Render API]
    API --> DB[(DataStore/DB)]
-
+```
 
 
 # Example Notes web app WITH IMAGES (No installs, Hosting‑only) 
