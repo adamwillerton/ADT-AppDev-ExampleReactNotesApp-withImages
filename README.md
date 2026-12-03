@@ -1,3 +1,10 @@
+```mermaid
+graph TD
+   UI[Frontend UI] --> API[Render API]
+API --> DB[(DataStore/DB)]
+
+
+
 # Example Notes web app WITH IMAGES (No installs, Hosting‑only) 
 
 This repo is an update on the Example React Notes App used previously in the ADT App Dev module.
