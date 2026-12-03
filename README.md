@@ -1,7 +1,7 @@
 ```mermaid
 graph TD
-   UI[Frontend UI] --> API[Render API]
-   API --> DB[(DataStore/DB)]
+   UI[Frontend UI] --> Server[Render]
+   Server --> DB[(Firebase)]
 ```
 
 
